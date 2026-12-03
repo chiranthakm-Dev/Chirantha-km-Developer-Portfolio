@@ -18,13 +18,13 @@ export const content = {
   email: "chirantha.km15@gmail.com",
   phone: "+91 83102 28282",
   phoneHref: "tel:+918310228282",
-  github: "https://github.com/chirantha-km",
-  linkedin: "https://www.linkedin.com/in/chirantha-km",
-  title: "Chirantha K M | Python Engineer, Financial Data & Applied AI/ML",
+  github: "https://github.com/chiranthakm-Dev",
+  linkedin: "https://www.linkedin.com/in/chiranthkm/",
+  title: "Chirantha K M | Software Engineer, Backend & Data Systems and Applied ML",
   titleTemplate: "%s | Chirantha K M",
   description:
-    "Python engineer building financial-data pipelines, FastAPI services and ML-enabled systems. 50,000+ records processed daily at 99.4% reliability. Based in Bengaluru.",
-  roles: ["Python Engineer", "Financial Data Platforms", "Applied AI/ML"],
+    "Software engineer in Bengaluru with experience in backend engineering, data pipelines, full-stack product delivery, and applied machine learning.",
+  roles: ["Software Engineer", "Backend & Data Systems", "Applied ML"],
   portrait: {
     src: "/assets/PROFILE PICTURE.png",
     alt: "Portrait of Chirantha K M wearing a forest-green suit",
@@ -32,9 +32,9 @@ export const content = {
   },
   hero: {
     eyebrow: "Engineering · Data · Research",
-    descriptor: "Python Engineer | Financial Data Platforms | Applied AI/ML",
+    descriptor: "Software Engineer | Backend & Data Systems | Applied ML",
     subline:
-      "I build the backend systems that move, check, and analyse financial data, and I research how to make AI outputs more reliable.",
+      "I build backend services, data pipelines, and full-stack products, and apply machine learning to problems like anomaly detection.",
     note: "Bengaluru, India",
     primary: "Download Resume",
     secondary: "Explore my work",
@@ -51,7 +51,7 @@ export const content = {
     linkedin: "LinkedIn profile",
     source: "Source code",
     research: "Ongoing research",
-    footer: "Python · Data · Research",
+    footer: "Software Engineering · Data · Applied ML",
     back: "Back to portfolio",
     notFound: "Page not found",
     notFoundDetail:
@@ -92,9 +92,9 @@ export const content = {
     { id: "contact", title: "Contact", note: "Start a conversation" },
   ],
   summary: [
-    "I’m a Python engineer who builds software that handles financial data accurately and at scale. That means pipelines that collect and clean thousands of records a day, APIs that other apps rely on, and machine-learning models that spot unusual patterns.",
-    "At SuperBuilt AI, I built pipelines that process 50,000+ financial records daily with 99.4% reliability, and made the database queries that check those records about 10× faster. I also research how to detect when large language models give wrong or made-up answers.",
-    "Based in Bengaluru. I work in English, Kannada, and Hindi.",
+    "I graduated in Computer Science and Business Systems in 2026 and have full-time and internship experience in backend engineering, data pipelines, and full-stack development.",
+    "I built financial data pipelines that handle 50,000+ records a day at 99.4% reliability, delivered a multi-module platform as the sole engineer, and co-authored an IEEE conference paper on applied machine learning.",
+    "I work across requirements, system design, testing, and deployment. I’m based in Bengaluru and work in English, Kannada, and Hindi.",
   ],
   proof: [
     {
@@ -102,7 +102,7 @@ export const content = {
       label: "Financial records processed daily",
       meaning: "The pipelines I built handle real volume, not demo data.",
       context:
-        "SuperBuilt AI · Backend / Data Engineer Intern · Feb to May 2025.",
+        "SuperBuilt AI · Backend and Data Engineering Intern · Feb to May 2025.",
     },
     {
       value: "99.4%",
@@ -110,15 +110,15 @@ export const content = {
       meaning:
         "Records were validated, retried on failure, and failed ones routed aside instead of being lost.",
       context:
-        "SuperBuilt AI · Backend / Data Engineer Intern · Feb to May 2025.",
+        "SuperBuilt AI · Backend and Data Engineering Intern · Feb to May 2025.",
     },
     {
       value: "8s → 900ms",
-      label: "Reconciliation query speed (~10× faster)",
+      label: "Reconciliation query speed (~9× faster)",
       meaning:
         "Reconciliation means checking that records from different sources agree. I made that check fast using indexing and partitioning.",
       context:
-        "SuperBuilt AI · Backend / Data Engineer Intern · Feb to May 2025.",
+        "SuperBuilt AI · Backend and Data Engineering Intern · Feb to May 2025.",
     },
   ],
   howWork: {
@@ -146,111 +146,70 @@ export const content = {
       },
     ],
   },
-  // Render only the skills and certifications listed here. TODOs are authoring notes, not credentials.
-  // TODO: Confirm any additional tools (Monte Carlo, risk metrics, portfolio optimization, QuantConnect / LEAN) before adding them.
-  // TODO: Add QuantConnect only with a verified exact course title/year and proof; use in-progress only after confirmation.
-  // TODO: Verify exact transcript titles for Financial Accounting, Financial Management, Marketing Research, and Principles of Management before adding coursework.
   skills: [
     {
-      title: "Programming & Data",
-      items: [
-        "Python",
-        "SQL",
-        "Go",
-        "C++",
-        "Pandas",
-        "NumPy",
-        "Data Structures & Algorithms",
-        "Object-Oriented Programming",
-      ],
+      title: "Languages",
+      items: ["Python", "SQL", "Go", "JavaScript"],
     },
     {
-      title: "Backend & Platforms",
-      items: [
-        "FastAPI",
-        "REST APIs",
-        "Kafka",
-        "Redis",
-        "WebSockets",
-        "JWT / RBAC",
-        "PostgreSQL",
-        "MongoDB",
-      ],
+      title: "Backend & APIs",
+      items: ["FastAPI", "REST APIs", "WebSockets", "Microservices", "JWT Authentication", "Role-Based Access Control"],
     },
     {
-      title: "Applied AI & Research",
-      items: [
-        "Scikit-learn",
-        "XGBoost",
-        "Anomaly Detection",
-        "Feature Engineering",
-        "Predictive Modelling",
-        "LLM Reliability Research",
-      ],
+      title: "Data & Streaming",
+      items: ["PostgreSQL", "Apache Kafka", "Redis", "Supabase", "Pandas", "NumPy", "Schema Design", "Query Optimization"],
     },
     {
-      title: "Quantitative Methods",
-      items: [
-        "Statistical Analysis",
-        "Time-Series Data",
-        "Backtesting Frameworks (Backtrader contributor)",
-        "Quantitative Research Workflows",
-        "Financial Data Reconciliation",
-        "Operations Research",
-      ],
+      title: "Machine Learning",
+      items: ["scikit-learn", "XGBoost", "Anomaly Detection", "Feature Engineering", "Model Evaluation"],
     },
     {
-      title: "Infrastructure & Quality",
-      items: [
-        "Docker",
-        "Kubernetes",
-        "GitHub Actions",
-        "pytest",
-        "Prometheus",
-        "Grafana",
-        "GCP Cloud Run",
-        "AWS (working knowledge)",
-        "Linux",
-      ],
+      title: "Cloud & DevOps",
+      items: ["Docker", "GitHub Actions", "CI/CD", "pytest", "Google Cloud", "Cloudflare Pages", "Kubernetes (familiar)", "AWS (familiar)"],
+    },
+    {
+      title: "Observability",
+      items: ["Prometheus", "Grafana", "Structured Logging", "Pipeline Health Monitoring"],
     },
   ],
   experience: [
     {
-      title: "Quant Analyst & Tech",
+      title: "Software Engineer (Full-time)",
       organization: "Reverb Inc.",
       location: "Remote",
       start: "2026-05",
-      end: "2026-09",
-      dates: "May 2026 – Sep 2026",
+      end: "2026-11",
+      dates: "May 2026 – Nov 2026",
       bullets: [
-        "Translated quantitative research questions into reproducible data workflows, experiments, and Python-based solutions; refined approaches using results and stakeholder feedback.",
-        "Owned data preparation, quantitative analysis, debugging, and technical delivery from problem definition through implementation in collaboration with stakeholders.",
+        "Led the design and build of a multilingual language and brand studio’s website using Astro, Cloudflare Pages, and Supabase (PostgreSQL).",
+        "Designed the client inquiry pipeline, routing, JSON-LD structured data, and admin dashboard. Wrote the phased implementation spec for engineering handoff.",
+        "Built a reusable design system with CSS custom properties and reduced-motion support. Worked directly with the founder to turn brand and content requirements into shipped features.",
       ],
     },
     {
-      title: "Full-Stack Engineer & Technical Lead (Intern)",
+      title: "Full-Stack Engineer Intern",
       organization: "MSR Solutions",
       location: "Bengaluru, India",
       start: "2025-12",
       end: "2026-05",
       dates: "Dec 2025 – May 2026",
       bullets: [
-        "Independently shipped production web, mobile, admin, and CRM applications, designing backend APIs, data integrations, and maintainable services.",
-        "Developed an ML-powered estimation feature, translating quantitative cost and timeline models into an end-user product.",
-        "Led architecture, implementation, testing, and deployments through rapid iterations with technical and business stakeholders.",
+        "As sole engineer for a civil engineering firm, delivered the public website, employee portal, admin panel, and CRM using React and Supabase. Owned requirements, API design, testing, and deployment.",
+        "Built a gated calculator using cost and timeline models so prospective clients could get an instant project estimate before contacting sales.",
+        "Wrote the product requirements document and created the design system for all modules.",
       ],
     },
     {
-      title: "Backend / Data Engineer Intern",
+      title: "Backend and Data Engineering Intern",
       organization: "SuperBuilt AI",
       location: "Remote",
       start: "2025-02",
       end: "2025-05",
       dates: "Feb 2025 – May 2025",
       bullets: [
-        "Developed Python and SQL financial-data pipelines processing 50,000+ records daily; implemented reconciliation, validation, idempotent retries, and dead-letter handling to achieve 99.4% reliability.",
-        "Improved PostgreSQL reconciliation queries from 8s to 900ms using composite indexes, partitioning, and schema optimization.",
-        "Implemented statistical anomaly detection with Z-score and Isolation Forest; exposed Prometheus metrics and investigated data-quality failures.",
+        "Developed Python and SQL financial-data pipelines processing 50,000+ records daily; implemented reconciliation, validation, retries, and dead-letter handling to achieve 99.4% reliability.",
+        "Improved PostgreSQL reconciliation queries from 8 seconds to 900 milliseconds using composite indexes and table partitioning.",
+        "Implemented statistical anomaly detection with Z-score and Isolation Forest; used Prometheus metrics to monitor pipeline health and catch data-quality failures before they reached downstream reports.",
       ],
     },
     {
@@ -262,16 +221,16 @@ export const content = {
       dates: "Jan 2024 – Feb 2024",
       bullets: [
         "Built a reproducible Python ML pipeline for ingestion, feature engineering, training, and evaluation, with 78% pytest coverage.",
-        "Reduced debugging MTTR from 4 hours to under 45 minutes using structured logging and Grafana dashboards.",
+        "Added structured logging and Grafana dashboards to make pipeline failures easier to trace and fix.",
       ],
     },
   ] satisfies Entry[],
   // TODO: Project repository and live destinations must come from PDF hyperlink annotations or owner confirmation. Do not infer URLs from slugs.
   projects: [
     {
-      title: "Real-Time Statistical Anomaly Detection Engine",
+      title: "Real-Time Anomaly Detection Engine",
       bullets: [
-        "Processed 500 transactions/sec through Kafka, combining Z-score, IQR, and Isolation Forest with PostgreSQL persistence, API endpoints, and latency monitoring.",
+        "Scored 500 transactions per second streamed through Kafka using Z-score, IQR, and Isolation Forest. Stored flags in PostgreSQL, served them via FastAPI, and tracked end-to-end latency in Grafana. The project placed in the top five out of 2,000+ teams at the 2025 Indegene Hackathon.",
       ],
       tags: [
         "Python",
@@ -285,9 +244,9 @@ export const content = {
       ],
     },
     {
-      title: "Production REST API — Task & Team Management",
+      title: "Task and Team Management API",
       bullets: [
-        "Achieved sub-100ms p95 latency under 500 concurrent users and 84% pytest coverage with JWT/RBAC, Redis rate limiting, and automated testing.",
+        "Kept p95 latency under 100 milliseconds in load tests with 500 concurrent users. Used JWT authentication, role-based access control, and Redis rate limiting, with 84% pytest coverage enforced in CI.",
       ],
       tags: [
         "FastAPI",
@@ -300,9 +259,9 @@ export const content = {
       ],
     },
     {
-      title: "Real-Time Event Streaming & Notification Service",
+      title: "Event Streaming and Notification Service",
       bullets: [
-        "Handled 1,000+ events/min with Kafka consumer groups, dead-letter routing, idempotency, Redis, and consumer-lag monitoring.",
+        "Delivered 1,000+ events per minute to WebSocket clients using idempotent Kafka consumer groups, dead-letter routing, and consumer-lag monitoring.",
       ],
       tags: [
         "Python",
@@ -315,7 +274,7 @@ export const content = {
       ],
     },
     {
-      title: "Ovia — Predictive Modelling Research",
+      title: "Ovia: Predictive Modelling for Women’s Wellness",
       bullets: [
         "Developed a reproducible XGBoost workflow for feature processing, evaluation, and FastAPI inference with PostgreSQL; research accepted for IEEE NELEX 2026.",
       ],
@@ -361,7 +320,7 @@ export const content = {
     end: "2026",
     dates: "2022 – 2026",
     bullets: [
-      "GPA: 8.3/10",
+      "CGPA: 8.3/10",
       "Coursework: Data Structures & Algorithms, Operating Systems, DBMS, Operations Research, Business Analytics, Computer Networks.",
     ],
   } satisfies Entry,
@@ -423,7 +382,7 @@ export const content = {
       title: "Founder & Technical Lead — Echo Club",
       year: "2023",
       detail:
-        "FinTech-focused student community, Jain University; 2023–present.",
+        "FinTech student community at Jain University (2023–2026).",
     },
     {
       title: "Founding Member & Tech/PR Lead — Tech Council SCSE",
@@ -431,14 +390,12 @@ export const content = {
       detail: "Led technical and PR operations for three years.",
     },
     {
-      title: "Technical Lead — Cultural Club",
-      year: "2022",
-      detail: "Managed AV infrastructure for large-scale campus events.",
+      title: "Founder — Furs and Feathers",
+      year: "",
+      detail: "Animal welfare NGO.",
     },
   ],
-  // TODO: Hindi proficiency varies by source; omit proficiency labels until confirmed.
-  languages: "English · Kannada · Hindi",
-  // Download uses the supplied Chirantha_KM_AiDP_.pdf verbatim; do not regenerate unless requested.
+  languages: "English (professional) · Kannada (native) · Hindi (fluent)",
   resumePath: "/resume.pdf",
   resumeFilename: "Chirantha_K_M_Resume.pdf",
 } as const;

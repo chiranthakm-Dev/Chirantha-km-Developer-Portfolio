@@ -1,9 +1,11 @@
+import { content } from "./content";
+
 const config = {
-  title: "Chirantha K M| A Software Devloper",
+  title: content.title,
   description: {
-    long: "Explore the portfolio of Chirantha K M, a full-stack developer and creative technologist specializing in interactive web experiences, 3D animations, and innovative projects. Discover my latest work, including Coding Ducks, The Booking Desk, Ghostchat, and more. Let's build something amazing together!",
+    long: content.description,
     short:
-      "Discover the portfolio of Chirantha K M, a full-stack developer creating interactive web experiences and innovative projects.",
+      content.description,
   },
   keywords: [
     "Chirantha",
@@ -24,20 +26,20 @@ const config = {
     "Framer Motion",
   ],
   author: "Chirantha K M",
-  email: "chirantha.km88@gmail.com",
-  site: "chiranthkm-dev.vercel",
+  email: content.email,
+  site: content.url,
 
   // for github stars button
   githubUsername: "chiranthakm-Dev",
-  githubRepo: "https://github.com/chiranthakm-Dev",
+  githubRepo: content.github,
 
   get ogImg() {
     return this.site + "/assets/seo/og-image.png";
   },
   social: {
-    linkedin: "https://www.linkedin.com/in/chiranthkm",
+    linkedin: content.linkedin,
     instagram: "https://www.instagram.com/chiranth_k_m_?igsh=MXZrdzdlaHF6NHhuag%3D%3D&utm_source=qr",
-    github: "https://github.com/chiranthakm-Dev",
+    github: content.github,
   },
 };
 export { config };

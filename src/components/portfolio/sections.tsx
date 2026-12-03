@@ -298,7 +298,7 @@ export function PortfolioSections() {
         <div className="achievement-grid">
           {c.achievements.map((entry) => (
             <article key={entry.title} data-reveal>
-              <time dateTime={entry.year}>{entry.year}</time>
+              {entry.year && <time dateTime={entry.year}>{entry.year}</time>}
               <h3>{entry.title}</h3>
               <p>{entry.detail}</p>
             </article>
@@ -320,6 +320,7 @@ export function PortfolioSections() {
             <div>
               <span>{c.labels.location}</span>
               <p>{c.location}</p>
+              <p>{c.languages}</p>
             </div>
             <div>
               <span>{c.labels.elsewhere}</span>

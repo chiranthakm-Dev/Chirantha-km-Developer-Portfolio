@@ -1,4 +1,5 @@
 "use client";
+import { content } from "./content";
 import React, { useEffect, useState } from "react";
 // Import necessary icons
 import { DiMongodb, DiPostgresql } from "react-icons/di";
@@ -46,8 +47,8 @@ import "@splidejs/react-splide/css";
 const CONTACT_LINKS = [
   {
     name: "Email",
-    content: "chirantha.km88@gmail.com",
-    href: "mailto:chirantha.km88@gmail.com",
+    content: content.email,
+    href: `mailto:${content.email}`,
     icon: <FaEnvelope size={"24px"} />,
   },
   {
@@ -58,14 +59,14 @@ const CONTACT_LINKS = [
   },
   {
     name: "LinkedIn",
-    href: "https://linkedin.com/in/chiranthkm",
+    href: content.linkedin,
     content: "/in/chiranthkm",
     icon: <FaLinkedin size={"24px"} />,
   },
   {
     name: "GitHub",
-    href: "https://github.com/chiranthkm",
-    content: "/chiranthkm",
+    href: content.github,
+    content: "/chiranthakm-Dev",
     icon: <FaGithub size={"24px"} />,
   },
 ];
